@@ -12,10 +12,10 @@
       "name": "TheIntroDB",
       "author": "TheIntroDB",
       "description": "Skip intros, recaps, credits, and previews in TV shows and movies in Stremio Enhanced using TheIntroDB API",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "repo": "https://github.com/TheIntroDB/stremio-enhanced-plugin",
       "preview": "https://theintrodb.org/thumbnail.png",
-      "download": "https://github.com/TheIntroDB/stremio-enhanced-plugin/releases/download/v1.2.1/tidb.plugin.js"
+      "download": "https://github.com/TheIntroDB/stremio-enhanced-plugin/releases/download/v1.2.2/tidb.plugin.js"
     },
     {
       "name": "Stremio Addon Manager",
@@ -252,6 +252,24 @@
       "repo": "https://github.com/notdxbi/dxbi-stremio",
       "preview": "https://raw.githubusercontent.com/notdxbi/dxbi-stremio/main/screenshots/home.jpg",
       "download": "https://raw.githubusercontent.com/notdxbi/dxbi-stremio/v2.38.9/dxbi.plugin.js"
+    },
+    {
+      "name": "Dual Subtitles",
+      "author": "REVENGE977",
+      "description": "Display two subtitle tracks simultaneously for language learning. Select Primary and Secondary subtitles right inside Stremio's subtitle menu with independent position, opacity, font size, color, and sync delay.",
+      "version": "1.0.2",
+      "repo": "https://github.com/REVENGE977/Stremio-Dual-Subtitles",
+      "download": "https://github.com/REVENGE977/Stremio-Dual-Subtitles/releases/download/v1.0.2/dual-subtitles.plugin.js",
+      "preview": "https://raw.githubusercontent.com/REVENGE977/Stremio-Dual-Subtitles/refs/heads/main/preview.jpg"
+    },
+    {
+      "name": "Anime filler and arcs",
+      "author": "REVENGE977",
+      "description": "Tags anime episodes with Canon, Mixed, Filler, Recap, and Story Arc badges using AnimeFillerList, Jikan (MAL), and arc guides, with quick filter chips and settings toggles.",
+      "version": "1.0.0",
+      "repo": "https://github.com/REVENGE977/Stremio-anime-filler-and-arcs/",
+      "download": "https://github.com/REVENGE977/Stremio-anime-filler-and-arcs/releases/download/v1.0.0/anime-filler-and-arcs.plugin.js",
+      "preview": "https://github.com/REVENGE977/Stremio-anime-filler-and-arcs/blob/main/preview.png?raw=true"
     }
   ],
   "themes": [
@@ -271,15 +289,6 @@
       "repo": "https://github.com/REVENGE977/StremioAmoledTheme",
       "preview": "https://github.com/REVENGE977/stremio-enhanced/raw/main/images/amoled_screenshot.png",
       "download": "https://raw.githubusercontent.com/REVENGE977/StremioAmoledTheme/refs/heads/main/amoled.theme.css"
-    },
-    {
-      "name": "Hide Titlebar Buttons",
-      "author": "mouadbt",
-      "description": "Hides the window controls (minimize, maximize, close) from the titlebar.",
-      "version": "1.0.0",
-      "repo": "https://github.com/mouadbt/hide-titlebar-buttons",
-      "preview": "https://raw.githubusercontent.com/mouadbt/hide-titlebar-buttons/main/assets/preview.png",
-      "download": "https://raw.githubusercontent.com/mouadbt/hide-titlebar-buttons/main/hide-titlebar-buttons.theme.css"
     },
     {
       "name": "Mint Dark",
