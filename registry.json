@@ -275,10 +275,10 @@
       "name": "StremioSync",
       "author": "LogicalKarma",
       "description": "Watch Stremio together: rooms through public Nostr relays (end-to-end encrypted, nothing to set up) or your own StremioSync server.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "repo": "https://github.com/t6fb3m59/stremiosync-plugin",
-      "download": "https://github.com/t6fb3m59/stremiosync-plugin/releases/download/v1.2.0/StremioSync.plugin.js",
-      "preview": "https://raw.githubusercontent.com/t6fb3m59/stremiosync-plugin/v1.2.0/docs/screenshot-room.png"
+      "download": "https://github.com/t6fb3m59/stremiosync-plugin/releases/download/v1.2.1/StremioSync.plugin.js",
+      "preview": "https://raw.githubusercontent.com/t6fb3m59/stremiosync-plugin/v1.2.1/docs/screenshot-room.png"
     }
   ],
   "themes": [
