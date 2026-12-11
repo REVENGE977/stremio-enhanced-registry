@@ -270,6 +270,15 @@
       "repo": "https://github.com/REVENGE977/Stremio-anime-filler-and-arcs/",
       "download": "https://github.com/REVENGE977/Stremio-anime-filler-and-arcs/releases/download/v1.0.0/anime-filler-and-arcs.plugin.js",
       "preview": "https://github.com/REVENGE977/Stremio-anime-filler-and-arcs/blob/main/preview.png?raw=true"
+    },
+    {
+      "name": "StremioSync",
+      "author": "LogicalKarma",
+      "description": "Watch Stremio together: rooms through public Nostr relays (end-to-end encrypted, nothing to set up) or your own StremioSync server.",
+      "version": "1.3.2",
+      "repo": "https://github.com/t6fb3m59/stremiosync-plugin",
+      "download": "https://github.com/t6fb3m59/stremiosync-plugin/releases/download/v1.3.2/StremioSync.plugin.js",
+      "preview": "https://raw.githubusercontent.com/t6fb3m59/stremiosync-plugin/v1.3.2/docs/screenshot-room.png"
     }
   ],
   "themes": [
