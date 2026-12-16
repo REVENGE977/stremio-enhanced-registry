@@ -51,7 +51,7 @@
     {
       "name": "Stremio Intro Skip",
       "author": "shugi12345",
-      "description": "Community-powered “Skip Intro” for shows and movies in Stremio Enhanced.",
+      "description": "Community-powered \u201cSkip Intro\u201d for shows and movies in Stremio Enhanced.",
       "version": "1.1.0",
       "repo": "https://github.com/shugi12345/stremio-skip-button",
       "download": "https://github.com/shugi12345/stremio-skip-button/releases/download/v1.1.0/skip-intro.plugin.js"
@@ -159,7 +159,7 @@
       "repo": "https://github.com/M-1u/stremio-collapsible-filters",
       "download": "https://github.com/M-1u/stremio-collapsible-filters/releases/download/v1.3.3/collapsible-filters.plugin.js"
     },
-    { 
+    {
       "name": "Library Stats",
       "author": "M-1u",
       "description": "A stats panel for your Stremio Library: totals, watched split, movies vs series, and per-folder counts (works with Library Folders). No network calls.",
@@ -203,7 +203,7 @@
     {
       "name": "Library Folders",
       "author": "M-1u",
-      "description": "Organize your Library into folders and subfolders — right-click or drag an item to file it away, rubber-band multi-select, and bulk actions (mark all watched/unwatched, remove all). 100% local, nothing is synced.",
+      "description": "Organize your Library into folders and subfolders \u2014 right-click or drag an item to file it away, rubber-band multi-select, and bulk actions (mark all watched/unwatched, remove all). 100% local, nothing is synced.",
       "version": "1.6.2",
       "repo": "https://github.com/M-1u/stremio-library-folders",
       "preview": "https://raw.githubusercontent.com/M-1u/stremio-library-folders/main/screenshots/folders-grid.png",
@@ -279,6 +279,15 @@
       "repo": "https://github.com/t6fb3m59/stremiosync-plugin",
       "download": "https://github.com/t6fb3m59/stremiosync-plugin/releases/download/v1.4.0/StremioSync.plugin.js",
       "preview": "https://raw.githubusercontent.com/t6fb3m59/stremiosync-plugin/v1.4.0/docs/screenshot-room.png"
+    },
+    {
+      "name": "IntroHater",
+      "author": "IntroHater",
+      "description": "Skip intros, recaps, credits, and previews in TV shows and movies in Stremio Enhanced using the IntroHater API",
+      "version": "1.0.0",
+      "repo": "https://github.com/introhaterapp/IntroHater",
+      "preview": "https://introhater.com/thumbnail.png",
+      "download": "https://github.com/introhaterapp/IntroHater/releases/download/introhater-enhanced-v1.0.0/introhater.plugin.js"
     }
   ],
   "themes": [
