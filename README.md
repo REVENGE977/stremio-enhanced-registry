@@ -14,7 +14,7 @@ If you need help contact me on [Discord](https://discord.gg/jDsgcehrp7).
 ### Submitting guidelines:
 - No malicious or harmful code allowed. Any attempts to submit malicious content will result in a permanent block.
 - Code must be clear and readable. Obfuscated or intentionally confusing code will **not** be accepted.
-- Your plugin/theme must have metadata at the top of file. [Here is what that looks like.](https://github.com/REVENGE977/stremio-enhanced?tab=readme-ov-file#-creating-your-own-plugin)
+- Your plugin/theme must have metadata at the top of file. [Here is what that looks like.](https://github.com/REVENGE977/stremio-enhanced/wiki#getting-started-the-metadata)
 - Follow the existing JSON structure.
 - For plugins, the "download" field in the metadata must link to a direct raw file URL pointing to a specific version of your plugin (not a latest or dynamic link).
 
