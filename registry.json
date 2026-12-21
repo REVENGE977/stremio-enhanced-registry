@@ -279,6 +279,15 @@
       "repo": "https://github.com/t6fb3m59/stremiosync-plugin",
       "download": "https://github.com/t6fb3m59/stremiosync-plugin/releases/download/v1.4.0/StremioSync.plugin.js",
       "preview": "https://raw.githubusercontent.com/t6fb3m59/stremiosync-plugin/v1.4.0/docs/screenshot-room.png"
+    },
+    {
+      "name": "IntroHater",
+      "author": "IntroHater",
+      "description": "Skip intros, recaps, credits, and previews in TV shows and movies in Stremio Enhanced using the IntroHater API",
+      "version": "1.0.0",
+      "repo": "https://github.com/introhaterapp/IntroHater",
+      "preview": "https://introhater.com/thumbnail.png",
+      "download": "https://github.com/introhaterapp/IntroHater/releases/download/introhater-enhanced-v1.0.0/introhater.plugin.js"
     }
   ],
   "themes": [
