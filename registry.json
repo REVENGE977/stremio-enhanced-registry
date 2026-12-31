@@ -57,60 +57,22 @@
       "download": "https://github.com/shugi12345/stremio-skip-button/releases/download/v1.1.0/skip-intro.plugin.js"
     },
     {
-      "name": "EnhancedCovers [Modern Glass]",
-      "author": "Fxy rewritten and improved by MrBlu03",
-      "description": "Widens the cover images in the Continue Watching section using background images with logo overlay.",
-      "version": "26.0.1",
+      "name": "Glass Layout [Refract]",
+      "author": "Fxy",
+      "description": "The app around the Refract theme: a bar at the top, bottom or side, titles as a sheet or full screen with trailers, a command bar, a new player with a pause screen, Auto Skip, TV Mode, and light and dark mode. Needs the Refract theme.",
+      "version": "27.0.0",
       "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://github.com/Fxy6969/Stremio-Glass-Theme/releases/download/26.0.1/enhanced-covers.plugin.js"
+      "preview": "https://raw.githubusercontent.com/Fxy6969/Stremio-Glass-Theme/v27/docs/v27-command-bar.jpg",
+      "download": "https://raw.githubusercontent.com/Fxy6969/Stremio-Glass-Theme/27.0.0/dist/glass-layout.plugin.js"
     },
     {
-      "name": "Enhanced Video Player [Modern Glass]",
+      "name": "Glass Engine [Refract]",
       "author": "Fxy",
-      "description": "Enhances the video player with additional features and designs.",
-      "version": "26.0.1",
+      "description": "Optional. Real refracting liquid glass (WebGL2) for the Refract theme: the tabs, menus and dialogs, and buttons, switches and sliders while you use them.",
+      "version": "27.0.0",
       "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://github.com/Fxy6969/Stremio-Glass-Theme/releases/download/26.0.1/enhanced-player.plugin.js"
-    },
-    {
-      "name": "Enhanced Title Bar [Modern Glass]",
-      "author": "Fxy",
-      "description": "Enhances the title bar with additional information.",
-      "version": "26.0.1",
-      "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://github.com/Fxy6969/Stremio-Glass-Theme/releases/download/26.0.1/enhanced-titlebar.plugin.js"
-    },
-    {
-      "name": "Dynamic Hero [Modern Glass]",
-      "author": "Fxy",
-      "description": "Netflix-style rotating hero banner.",
-      "version": "26.0.1",
-      "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://github.com/Fxy6969/Stremio-Glass-Theme/releases/download/26.0.1/hero-div.plugin.js"
-    },
-    {
-      "name": "Horizontal Navigation [Modern Glass]",
-      "author": "Fxy",
-      "description": "Moves your vertical navigation bar to a horizontal position.",
-      "version": "26.0.1",
-      "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://github.com/Fxy6969/Stremio-Glass-Theme/releases/download/26.0.1/horizontal-navigation.plugin.js"
-    },
-    {
-      "name": "Initializer [Modern Glass]",
-      "author": "Fxy",
-      "description": "Initializes plugins, checks for required dependencies and updates",
-      "version": "26.0.1",
-      "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://github.com/Fxy6969/Stremio-Glass-Theme/releases/download/26.0.1/initializer.plugin.js"
-    },
-    {
-      "name": "Picture in Picture [Modern Glass]",
-      "author": "Fxy",
-      "description": "Adds a picture in picture button to the video player.",
-      "version": "26.0.1",
-      "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://github.com/Fxy6969/Stremio-Glass-Theme/releases/download/26.0.1/picture-in-picture.plugin.js"
+      "preview": "https://raw.githubusercontent.com/Fxy6969/Stremio-Glass-Theme/v27/docs/v27-home.jpg",
+      "download": "https://raw.githubusercontent.com/Fxy6969/Stremio-Glass-Theme/27.0.0/dist/glass-engine.plugin.js"
     },
     {
       "name": "Stremio Addon Manager",
@@ -291,12 +253,13 @@
   ],
   "themes": [
     {
-      "name": "Modern Glass",
+      "name": "Refract",
       "author": "Fxy",
-      "description": "A theme that takes advantage of Modern Glass Styles with Light and Dark Theme.",
-      "version": "v26.0.1",
+      "description": "Liquid glass for Stremio, formerly Modern Glass: glass tabs, wide artwork, and calm light and dark palettes. Pair it with the Glass Layout and Glass Engine plugins.",
+      "version": "27.0.0",
       "repo": "https://github.com/Fxy6969/Stremio-Glass-Theme",
-      "download": "https://raw.githubusercontent.com/Fxy6969/Stremio-Glass-Theme/refs/heads/v26/themes/liquid-glass.theme.css"
+      "preview": "https://raw.githubusercontent.com/Fxy6969/Stremio-Glass-Theme/v27/docs/v27-home.jpg",
+      "download": "https://raw.githubusercontent.com/Fxy6969/Stremio-Glass-Theme/refs/heads/v27/dist/refract.theme.css"
     },
     {
       "name": "Amoled Dark",
